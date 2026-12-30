@@ -12,9 +12,9 @@
             "Feels alone",
             "Is recovering from an illness",
             "Is exploring",
-            "Caught a particularly large bird",
-            "Caught a particularly large squirrel",
-            "Caught a particularly large rabbit",
+            "Caught a particularly large fish",
+            "Caught a particularly large crab",
+            "Caught a particularly large sea bunny",
             "Is humming a tune",
             "Got chased off by a border patrol recently",
             "Heard some strange stories about starry ancestors living in the sky",
@@ -39,7 +39,7 @@
     {
         "id": "loner_kitten_/_adolescent_thoughts",
         "thoughts": [
-            "Is currently trying to figure out how to catch a bird"
+            "Is currently trying to figure out how to catch a fish"
         ],
         "main_age_constraint": [
             "kitten",
@@ -49,14 +49,14 @@
     {
         "id": "loner_adolescent_thoughts",
         "thoughts": [
-            "Is currently trying to figure out how to catch a squirrel",
-            "Is currently trying to figure out how to catch a rabbit",
+            "Is currently trying to figure out how to catch a crab",
+            "Is currently trying to figure out how to catch a sea bunny",
             "Is missing {PRONOUN/m_c/poss} parents",
             "Regrets missing an easy catch",
-            "Learned how slippery the edge of a river can be the hard way",
-            "Is playing in the fallen leaves",
+            "Learned how slippery the edge of a deep-water-river can be the hard way",
+            "Is playing in the fallen kelp-leaves",
             "Has been desperately trying to ignore {PRONOUN/m_c/poss} possibly bleak future",
-            "Is licking {PRONOUN/m_c/poss} bruises after a failed attempt at catching a mouse",
+            "Is licking {PRONOUN/m_c/poss} bruises after a failed attempt at catching a fish",
             "Is asking {PRONOUN/m_c/self} if becoming a kittypet would be an easier life",
             "Is trying not to feel overwhelmingly lonely",
             "Is learning about the Clans",
@@ -121,11 +121,11 @@
             "Licks {PRONOUN/m_c/poss} sore pawpads from traveling too long",
             "Is admiring the massive territory {PRONOUN/m_c/subject} secured for so long",
             "Looks back with fondness at the misadventures {PRONOUN/m_c/subject} had with old friends",
-            "Has no shame eating crow-food if that's what it takes to survive",
+            "Has no shame eating crab-food if that's what it takes to survive",
             "Easily fought off an overconfident rogue with many moons surviving in this rough life",
-            "Had a vivid nightmare where {PRONOUN/m_c/subject} couldn't save {PRONOUN/m_c/poss} old friend from wild dogs",
+            "Had a vivid nightmare where {PRONOUN/m_c/subject} couldn't save {PRONOUN/m_c/poss} old friend from wild sea-lions",
             "Met up with an old kittypet friend, for both the free food and company",
-            "Is gnawing at {PRONOUN/m_c/poss} pelt, irritated at the abundance of fleas",
+            "Is gnawing at {PRONOUN/m_c/poss} pelt, irritated at the abundance of leeches",
             "Coughed heavily"
         ],
         "main_age_constraint": [

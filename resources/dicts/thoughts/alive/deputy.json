@@ -90,7 +90,7 @@
         "id": "strange_deputy_to_gen",
         "thoughts": [
             "Accidentally assigns the same cat to three patrols",
-            "Insists a hunting patrol needs to only bring back mice",
+            "Insists a hunting patrol needs to only bring back cod",
             "Goes missing and comes back smelling like garlic",
             "Is making odd noises",
             "Giggles at the thought of a bird trying to swim"
@@ -165,7 +165,7 @@
     {
         "id": "nervous_deputy",
         "thoughts": [
-            "Is fretting over a recent increase in fox sightings near the camp",
+            "Is fretting over a recent increase in sea-lion sightings near the camp",
             "Feels a twinge of worry about an approaching storm",
             "Is overthinking a recent encounter with a rival Clan",
             "Is stressing over why {PRONOUN/m_c/subject} became deputy",
@@ -270,7 +270,7 @@
             "Orders a hunting patrol to seek out {PRONOUN/m_c/poss} favorite prey",
             "Is mouthing off the other cats that they weren't important enough to be the leader's commander",
             "Is being smug that one day {PRONOUN/m_c/subject} will lead the Clan",
-            "Brags that StarClan choose {PRONOUN/m_c/object} as deputy because {PRONOUN/m_c/subject} were destined",
+            "Brags that StarClan chose {PRONOUN/m_c/object} as deputy because {PRONOUN/m_c/subject} were destined",
             "Believes c_n will thrive for generations when {PRONOUN/m_c/subject}{VERB/m_c/'re/'s} in charge",
             "Muzzle flushed red when a Clanmate bested {PRONOUN/m_c/object}",
             "Knows someday {PRONOUN/m_c/subject}'ll lead c_n better than previous leaders",
@@ -287,7 +287,7 @@
             "Was criticized for leading a patrol into a predator's den without a plan",
             "Is imagining dangerous predators to fight while bored",
             "Took a patrol an alternative route to explore more",
-            "Is creating a risky patrol to hunt down a fox scented nearby"
+            "Is creating a risky patrol to hunt down a seal scented nearby"
         ],
         "main_trait_constraint": [
             "daring"
@@ -488,7 +488,7 @@
     {
         "id": "healer_deputy",
         "thoughts": [
-            "Helps a Clanmate get a thorn out of {PRONOUN/r_c/poss} paw while out on patrol",
+            "Helps a Clanmate get a sea-urchin out of {PRONOUN/r_c/poss} paw while out on patrol",
             "Feels empathy for a sick Clanmate and is thinking of ways to help",
             "Is sharing knowledge about basic herbs with the Clan"
         ],
